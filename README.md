@@ -16,7 +16,7 @@ My personal curated collection of reusable Unity implementations, systems, utili
 All package dependencies that my library relies on in order to work.
 
 ### SaintsField
-A tool for enhancing your inspector and data serialization. Is extremely feature rich and is practically a free version of Odin Inspector.  
+A tool for enhancing your inspector and data serialization. Is extremely feature rich and is practically a free version of Odin Inspector. Make sure to enable `SaintsEditor` and `SaintsEvent` when a setup popup appears after installing.  
 `Repository:` https://github.com/TylerTemp/SaintsField  
 `git URL:` https://github.com/TylerTemp/SaintsField.git#5.31.9
 
