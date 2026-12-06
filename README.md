@@ -9,7 +9,7 @@ My personal curated collection of reusable Unity implementations, systems, utili
 5. Select `+` at the top-left corner of the package manager window
 6. Select `Install package from git URL`
 7. Install all third-party packages by their `git URL`
-8. Install UnityLibrary by pasting this `git URL` https://github.com/Castforn/UnityLibrary.git#1.0.0
+8. Install UnityLibrary by pasting this `git URL` https://github.com/Castforn/UnityLibrary.git
 9. Your done!
 
 ## Third-Party Packages
