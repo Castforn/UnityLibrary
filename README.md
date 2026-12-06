@@ -13,6 +13,7 @@ My personal curated collection of reusable Unity implementations, systems, utili
 9. Your done!
 
 ## Third-Party Packages
+All package dependencies that my library relies on in order to work.
 
 ### SaintsField
 An extension tool for enchancing your inspector. Is extremely feature rich and is practically a free version of Odin Inspector.  
