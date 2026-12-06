@@ -1,0 +1,32 @@
+{
+  "name": "com.castforn.unitylibrary",
+  "version": "1.0.0",
+
+  "displayName": "Unity Library",
+  "description": "My personal curated library for Unity.",
+  "unity": "6000.6",
+
+  "dependencies": {
+    "com.unity.burst": "2.0.0",
+    "com.unity.collections": "6.6.0",
+    "today.comes.saintsfield": "https://github.com/TylerTemp/SaintsField.git#5.31.9"
+  },
+  
+  "documentationUrl": "https://github.com/Castforn/UnityLibrary/blob/main/README.md",
+  "licensesUrl": "https://github.com/Castforn/UnityLibrary/blob/main/LICENSE.md",
+  "repository": {
+        "type": "git",
+        "url": "https://github.com/Castforn/UnityLibrary.git"
+      },
+
+  "keywords": [
+    "castforn",
+    "unity",
+    "library"
+  ],
+  
+  "author": {
+    "name": "Castforn",
+    "email": "castforn@gmail.com"
+  }
+}
